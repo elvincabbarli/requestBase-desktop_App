@@ -1,0 +1,135 @@
+.endpoint-sidebar {
+  width: 264px;
+  flex: none;
+  padding: 24px 14px 14px;
+  border-right: 1px solid #292a30;
+  background: #131417;
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 68px);
+}
+.sidebar-title {
+  padding: 0 8px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #a1a3ab;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+}
+.endpoint-count {
+  color: #858892;
+  font:
+    12px "DM Mono",
+    monospace;
+}
+.endpoint-search {
+  height: 40px;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid #33343b;
+  border-radius: 7px;
+  background: #101114;
+  color: #9da0a8;
+}
+.endpoint-search > span {
+  font-size: 20px;
+}
+.endpoint-search input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #eee;
+  font-size: 14px;
+}
+.endpoint-search input::placeholder {
+  color: #81838c;
+}
+.endpoint-groups {
+  overflow: auto;
+  flex: 1;
+  margin-top: 19px;
+}
+.endpoint-group {
+  margin-bottom: 19px;
+}
+.endpoint-group h2 {
+  margin: 0 8px 8px;
+  color: #898b94;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+.endpoint-link {
+  width: 100%;
+  min-height: 38px;
+  padding: 6px 8px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  text-align: left;
+  color: #dedfe2;
+}
+.endpoint-link:hover {
+  background: #1b1c20;
+}
+.endpoint-link.selected {
+  background: #22271d;
+  border-color: #37412c;
+}
+.endpoint-method {
+  width: 42px;
+  flex: none;
+  font:
+    11px "DM Mono",
+    monospace;
+  font-weight: 500;
+}
+.endpoint-method.get {
+  color: #87c8fd;
+}
+.endpoint-method.post {
+  color: #b8e378;
+}
+.endpoint-method.patch {
+  color: #e4bd76;
+}
+.endpoint-method.put {
+  color: #c3a2f6;
+}
+.endpoint-method.delete {
+  color: #ef8d8a;
+}
+.endpoint-path {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font:
+    12px "DM Mono",
+    monospace;
+}
+.no-endpoints {
+  padding: 8px;
+  color: #999ba3;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.endpoint-sidebar {
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+.endpoint-groups {
+  min-height: 0;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}

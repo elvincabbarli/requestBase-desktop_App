@@ -1,0 +1,123 @@
+.workspace-layout {
+  display: flex;
+  height: calc(100vh - 68px);
+  min-height: 0;
+  overflow: hidden;
+}
+.main-content {
+  width: min(100%, 1200px);
+  margin: 0 auto;
+  padding: 30px 38px 38px;
+  height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.page-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 23px;
+}
+.page-intro h1 {
+  margin: 7px 0 5px;
+  font:
+    700 27px Manrope,
+    sans-serif;
+  letter-spacing: -0.7px;
+}
+.intro-description {
+  margin: 0;
+  color: #a2a4ac;
+  font-size: 15px;
+}
+.connection-badge {
+  padding: 8px 11px;
+  border: 1px solid #37383f;
+  border-radius: 20px;
+  background: #191a1e;
+}
+.connection-badge.is-connected {
+  border-color: #3b4c2e;
+  color: #c6e8a4;
+}
+.request-section {
+  margin-top: 26px;
+}
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 11px;
+}
+.section-heading h2 {
+  margin: 4px 0 0;
+  font:
+    600 20px Manrope,
+    sans-serif;
+}
+.section-heading > span {
+  padding: 5px 9px;
+  border: 1px solid #383940;
+  border-radius: 5px;
+  color: #b1b3bb;
+  font-size: 13px;
+}
+.notice {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  padding: 13px 17px;
+  border: 1px solid #465436;
+  border-radius: 8px;
+  background: #20261b;
+  color: #e3efd7;
+  font-size: 14px;
+  box-shadow: 0 12px 35px #0008;
+}
+@media (max-width: 1050px) {
+  .main-content {
+    padding: 24px 22px;
+  }
+  .request-summary {
+    display: none;
+  }
+}
+@media (max-width: 850px) {
+  .main-content {
+    padding: 20px 16px;
+  }
+}
+.eyebrow {
+  margin: 0;
+  color: #a8c987;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+.empty-request {
+  padding: 22px;
+  border: 1px dashed #41434a;
+  border-radius: 9px;
+  background: #16171a;
+  color: #a5a7af;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.environment-switcher {
+  margin: 0 0 16px;
+}
+.response-comparison {
+  margin-bottom: 0;
+}
+
+.environment-toolbar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 0 0 16px;
+  flex-wrap: wrap;
+}
+.environment-toolbar .environment-switcher {
+  margin: 0;
+}

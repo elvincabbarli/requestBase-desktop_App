@@ -1,0 +1,250 @@
+.request-builder {
+  overflow: hidden;
+  border: 1px solid #2d2e34;
+  border-radius: 10px;
+  background: #17181b;
+}
+.request-endpoint {
+  min-height: 60px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #2d2e34;
+}
+.request-method {
+  padding: 5px 8px;
+  border-radius: 5px;
+  background: #202329;
+  font:
+    600 12px "DM Mono",
+    monospace;
+}
+.request-method.get {
+  color: #87c8fd;
+}
+.request-method.post {
+  color: #b8e378;
+}
+.request-method.patch {
+  color: #e4bd76;
+}
+.request-method.put {
+  color: #c3a2f6;
+}
+.request-method.delete {
+  color: #ef8d8a;
+}
+.request-endpoint code {
+  color: #f0f0f2;
+  font:
+    14px "DM Mono",
+    monospace;
+}
+.request-summary {
+  overflow: hidden;
+  color: #a1a3ab;
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.auth-toggle {
+  margin-left: auto;
+  flex: none;
+  padding: 8px 10px;
+  border: 1px solid #393a41;
+  border-radius: 6px;
+  background: #1e1f23;
+  color: #d4d5da;
+  font-size: 12px;
+}
+.auth-toggle span {
+  margin-left: 7px;
+  color: #9fa1a9;
+}
+.auth-fields {
+  padding: 14px;
+  display: flex;
+  align-items: end;
+  gap: 14px;
+  border-bottom: 1px solid #2d2e34;
+  background: #151619;
+}
+.auth-fields label,
+.schema-field {
+  display: grid;
+  gap: 7px;
+  color: #b9bbc2;
+  font-size: 13px;
+  font-weight: 600;
+}
+.auth-fields input,
+.schema-field input,
+.schema-field select,
+.schema-field textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 11px;
+  border: 1px solid #35363d;
+  border-radius: 6px;
+  outline: 0;
+  background: #101114;
+  color: #f0f0f2;
+  font-size: 14px;
+}
+.auth-fields input {
+  width: min(440px, 50vw);
+}
+.auth-fields small,
+.schema-field small {
+  color: #92949c;
+  font-size: 12px;
+  font-weight: 400;
+}
+.request-fields {
+  padding: 16px;
+  display: grid;
+  gap: 16px;
+}
+.parameter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+.schema-field input,
+.schema-field select {
+  height: 42px;
+}
+.schema-field textarea {
+  min-height: 82px;
+  resize: vertical;
+  font:
+    13px/1.6 "DM Mono",
+    monospace;
+}
+.schema-object {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #393a41;
+  border-radius: 7px;
+}
+.schema-object legend {
+  padding: 0 5px;
+  color: #d5d6db;
+  font-size: 13px;
+}
+.schema-children {
+  display: grid;
+  gap: 12px;
+}
+.schema-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  color: #c5c6cc;
+  font-size: 13px;
+}
+.schema-check input {
+  width: 16px;
+  height: 16px;
+  accent-color: #b8f56a;
+}
+.schema-check small {
+  color: #92949c;
+  font-size: 12px;
+}
+.body-schema-form {
+  display: grid;
+  gap: 11px;
+}
+.body-form-title {
+  margin: 0;
+  color: #a8c987;
+  font-size: 12px;
+  font-weight: 700;
+}
+.no-request-parameters,
+.cookie-note {
+  margin: 0;
+  color: #a1a3ab;
+  font-size: 13px;
+}
+.cookie-note {
+  color: #d5ba7a;
+}
+.request-actions {
+  min-height: 58px;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #2d2e34;
+}
+.request-actions > span {
+  color: #a1a3ab;
+  font-size: 13px;
+}
+.request-actions button {
+  height: 40px;
+  padding: 0 15px;
+  border: 1px solid #c1fb77;
+  border-radius: 6px;
+  background: #b8f56a;
+  color: #202818;
+  font-size: 14px;
+  font-weight: 700;
+}
+.request-actions button:disabled {
+  opacity: 0.65;
+}
+.request-actions button span {
+  margin-left: 8px;
+  font-size: 17px;
+}
+@media (max-width: 700px) {
+  .parameter-grid {
+    grid-template-columns: 1fr;
+  }
+  .request-endpoint {
+    flex-wrap: wrap;
+  }
+  .request-summary {
+    width: 100%;
+  }
+}
+
+.body-schema-help {
+  margin: 0;
+  color: #a1a3ab;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.body-schema-form .schema-field textarea {
+  min-height: 170px;
+}
+
+.request-endpoint .auth-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  line-height: 1;
+}
+.request-endpoint .auth-toggle span {
+  display: inline-block;
+  margin: 0;
+  line-height: 1;
+  transform: translateY(-1px);
+}
+
+.request-endpoint .auth-toggle span {
+  width: 6px;
+  height: 6px;
+  display: block;
+  flex: none;
+  border-right: 1px solid #9fa1a9;
+  border-bottom: 1px solid #9fa1a9;
+  margin: 0;
+  transform: translateY(-2px) rotate(45deg);
+}

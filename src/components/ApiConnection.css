@@ -1,0 +1,116 @@
+.api-connection {
+  padding: 20px;
+  border: 1px solid #2d2e34;
+  border-radius: 10px;
+  background: #17181b;
+}
+.connection-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.connection-heading h2 {
+  margin: 0;
+  font:
+    600 18px Manrope,
+    sans-serif;
+}
+.connection-heading p {
+  margin: 5px 0 0;
+  color: #a2a4ac;
+  font-size: 14px;
+}
+.local-label {
+  padding: 5px 8px;
+  border: 1px solid #3b4132;
+  border-radius: 5px;
+  color: #c1d9a1;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.connection-fields {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr auto;
+  align-items: end;
+  gap: 12px;
+  margin-top: 18px;
+}
+.connection-fields label {
+  display: grid;
+  gap: 7px;
+  color: #b9bbc2;
+  font-size: 13px;
+  font-weight: 600;
+}
+.connection-fields input {
+  width: 100%;
+  height: 42px;
+  padding: 0 11px;
+  border: 1px solid #35363d;
+  border-radius: 6px;
+  outline: 0;
+  background: #101114;
+  color: #f0f0f2;
+  font:
+    14px "DM Mono",
+    monospace;
+}
+.connection-fields input:focus {
+  border-color: #78964e;
+}
+.connection-fields button {
+  height: 42px;
+  padding: 0 18px;
+  border: 1px solid #c1fb77;
+  border-radius: 6px;
+  background: #b8f56a;
+  color: #202818;
+  font-size: 14px;
+  font-weight: 700;
+}
+.connection-fields button:disabled {
+  opacity: 0.65;
+}
+.connection-help {
+  margin: 12px 0 0;
+  color: #9698a1;
+  font-size: 12px;
+}
+.connection-help code {
+  color: #cbd5ba;
+  font:
+    12px "DM Mono",
+    monospace;
+}
+.connection-help {
+  display: grid;
+  gap: 8px;
+  line-height: 1.5;
+}
+.connection-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.connection-examples > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 8px;
+  border: 1px solid #30323a;
+  border-radius: 6px;
+  background: #131418;
+}
+.connection-examples b {
+  color: #b7bac3;
+  font-size: 11px;
+  font-weight: 600;
+}
+.connection-examples code {
+  color: #d3e6ba;
+}
+.connection-help small {
+  color: #858892;
+  font-size: 11px;
+}

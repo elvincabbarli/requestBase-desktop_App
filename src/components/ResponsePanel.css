@@ -1,0 +1,132 @@
+.response-panel {
+  margin-top: 22px;
+  border: 1px solid #2d2e34;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #17181b;
+}
+.response-heading {
+  min-height: 64px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.response-heading h2 {
+  margin: 3px 0 0;
+  font:
+    600 18px Manrope,
+    sans-serif;
+}
+.response-info {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #adafb6;
+  font:
+    12px "DM Mono",
+    monospace;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.response-info > span:first-child {
+  padding: 6px 8px;
+  border: 1px solid #3b3c42;
+  border-radius: 5px;
+}
+.response-info .success {
+  border-color: #3a4b2d;
+  background: #20281b;
+  color: #b9e790;
+}
+.response-info .failure {
+  border-color: #49312e;
+  color: #edaaa2;
+}
+.response-info button {
+  padding: 7px 9px;
+  border: 1px solid #3b3c42;
+  border-radius: 5px;
+  background: #202125;
+  color: #dedfe2;
+  font-size: 11px;
+}
+.response-info button:hover {
+  border-color: #65794a;
+}
+.response-body {
+  min-height: 100px;
+  max-height: 280px;
+  overflow: auto;
+  margin: 0;
+  padding: 15px;
+  border-top: 1px solid #2d2e34;
+  background: #111215;
+  color: #c5d6b1;
+  font:
+    13px/1.6 "DM Mono",
+    monospace;
+  white-space: pre-wrap;
+}
+.response-comparison {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid #2d2e34;
+}
+.response-comparison article + article {
+  border-left: 1px solid #2d2e34;
+}
+.response-comparison h3 {
+  margin: 0;
+  padding: 11px 13px;
+  border-bottom: 1px solid #2d2e34;
+  color: #b9bbc2;
+  font-size: 12px;
+}
+.response-comparison pre {
+  min-height: 140px;
+  max-height: 300px;
+  overflow: auto;
+  margin: 0;
+  padding: 13px;
+  background: #111215;
+  color: #c5d6b1;
+  font:
+    12px/1.6 "DM Mono",
+    monospace;
+  white-space: pre-wrap;
+}
+@media (max-width: 700px) {
+  .response-comparison {
+    grid-template-columns: 1fr;
+  }
+  .response-comparison article + article {
+    border-left: 0;
+    border-top: 1px solid #2d2e34;
+  }
+}
+
+.response-comparison .diff-line {
+  display: inline;
+}
+.response-comparison .diff-line i {
+  display: inline-block;
+  width: 13px;
+  font-size: 9px;
+  font-style: normal;
+  color: transparent;
+  vertical-align: 1px;
+}
+.response-comparison article:first-child .diff-line.changed {
+  background: #e4585822;
+}
+.response-comparison article:first-child .diff-line.changed i {
+  color: #e1847e;
+}
+.response-comparison article:last-child .diff-line.changed {
+  background: #8acb5930;
+}
+.response-comparison article:last-child .diff-line.changed i {
+  color: #a7dc7c;
+}
